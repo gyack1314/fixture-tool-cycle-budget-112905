@@ -1,0 +1,110 @@
+{
+  "heads": {
+    "J": {
+      "remaining": 3,
+      "sizes": [
+        "S"
+      ]
+    },
+    "K": {
+      "remaining": 4,
+      "sizes": [
+        "S",
+        "L"
+      ]
+    }
+  },
+  "actions": {
+    "fit": {
+      "cost": 2
+    },
+    "clean": {
+      "cost": 1
+    }
+  },
+  "events": [
+    [
+      "install",
+      "J",
+      1
+    ],
+    [
+      "turn",
+      "a",
+      1,
+      "fit"
+    ],
+    [
+      "torque",
+      "a",
+      1,
+      8
+    ],
+    [
+      "hold",
+      "a",
+      1,
+      2
+    ],
+    [
+      "turn",
+      "b",
+      1,
+      "clean"
+    ],
+    [
+      "detach",
+      "J",
+      1
+    ],
+    [
+      "install",
+      "K",
+      2
+    ],
+    [
+      "hold",
+      "b",
+      1,
+      2
+    ],
+    [
+      "torque",
+      "b",
+      2,
+      8
+    ],
+    [
+      "received",
+      "J"
+    ],
+    [
+      "accept",
+      "L"
+    ]
+  ],
+  "threshold": {
+    "torque": 7,
+    "hold": 2
+  },
+  "work": {
+    "small": {
+      "required": [
+        "a"
+      ],
+      "headSize": "S"
+    },
+    "large": {
+      "required": [
+        "a"
+      ],
+      "headSize": "L"
+    }
+  },
+  "stock": {
+    "replacement": [
+      "K"
+    ],
+    "cleanCannotResetLife": true
+  }
+}
