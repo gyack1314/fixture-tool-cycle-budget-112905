@@ -106,5 +106,12 @@
       "K"
     ],
     "cleanCannotResetLife": true
-  }
+  },
+  "history": [
+    {
+      "work": "small",
+      "step": "initial-seat",
+      "accepted": true
+    }
+  ]
 }
